@@ -22,6 +22,7 @@ class Body extends StatelessWidget {
         title: const Text('Customer App'),
         leading: IconButton(
           icon: const Icon(Icons.search),
+
           onPressed: () {
             showSearch(context: context, delegate: DataSearchDelegate(list));
           },
